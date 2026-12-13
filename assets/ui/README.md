@@ -1,0 +1,15 @@
+# T?i s?n giao di?n
+
+T?a ?? t?nh theo pixel g?c t? g?c tr?n tr?i. B?n s? l?n l??t l? x, y, r?ng v? cao.
+
+| T?p | K?ch th??c | V?ng ??t n?i dung |
+| --- | --- | --- |
+| btn-yellow.png | 480 ? 130 | 54, 24, 372, 66 |
+| btn-white.png | 480 ? 130 | 54, 24, 372, 66 |
+| btn-orange.png | 480 ? 130 | 54, 24, 372, 66 |
+| btn-green.png | 480 ? 130 | 54, 24, 372, 66 |
+| oxy-frame.png | 380 ? 80 | L?ng trong su?t 16, 17, 348, 46, b?n k?nh bo 21 |
+| depth-gauge.png | 60 ? 900 | V?ch t? y=25 ??n y=865, kho?ng c?ch 28. ??t nh?n ngo?i th??c ? x?66 |
+| panel.png | 620 ? 560 | 50, 70, 520, 440 |
+
+V? m?c oxy b?n d??i khung v? c?t theo l?ng bo tr?n. C? th? d?ng v?ng 30, 24, 320, 32 ?? c?n ch? ? gi?a thanh.
